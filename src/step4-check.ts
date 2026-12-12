@@ -11,3 +11,5 @@ export function average(values: number[]): number {
 }
 
 export const retryCheck = 1
+
+export const forcePushCheck = 1
