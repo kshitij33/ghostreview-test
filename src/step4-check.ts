@@ -9,3 +9,5 @@ export function average(values: number[]): number {
   }
   return total / values.length
 }
+
+export const retryCheck = 1
